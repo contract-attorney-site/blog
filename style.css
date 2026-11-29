@@ -21,3 +21,5 @@ footer{background:var(--navy);color:#cfd4e0;text-align:center;padding:18px;font-
 footer a{color:var(--gold)}
 img,table{max-width:100%}
 @media (max-width:600px){body{font-size:17px;line-height:1.9}h1{font-size:1.5rem}header .wrap{flex-direction:column;gap:6px;text-align:center}nav a{margin:0 9px}.wrap{padding:0 16px}blockquote{padding:6px 12px}}
+
+.site-links{margin:.75rem 0 0;line-height:2}.site-links a{color:#ae8b4a;font-weight:600;text-decoration:none}.site-links a:hover{text-decoration:underline}
