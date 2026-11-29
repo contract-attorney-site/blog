@@ -23,3 +23,5 @@ img,table{max-width:100%}
 @media (max-width:600px){body{font-size:17px;line-height:1.9}h1{font-size:1.5rem}header .wrap{flex-direction:column;gap:6px;text-align:center}nav a{margin:0 9px}.wrap{padding:0 16px}blockquote{padding:6px 12px}}
 
 .site-links{margin:.75rem 0 0;line-height:2}.site-links a{color:#ae8b4a;font-weight:600;text-decoration:none}.site-links a:hover{text-decoration:underline}
+
+.cta{margin:2rem 0;padding:1.25rem;border:1px solid #ae8b4a;border-radius:14px;background:#fffaf0}.cta a{color:#0a234c;font-weight:700}
