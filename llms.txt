@@ -1,0 +1,12 @@
+# مدونة محامي عقود
+
+> مدونة عربية تشرح أحكام العقود في الأنظمة السعودية بنصوصها الرسمية، بقلم المحامي عبدالعزيز محمد (خبرة تزيد عن 20 عامًا في صياغة العقود، ماجستير في القانون).
+
+## المحتوى
+
+- [المدونة](https://contract-attorney-site.github.io/blog/): مقالات عربية عن العقود والاتفاقيات في الأنظمة السعودية.
+- المحتوى إرشادي وليس استشارة قانونية.
+
+## مواقع الكاتب
+
+- [الموقع الرئيسي](https://www.contract-attorney.net/) | [متجر النماذج الجاهزة](https://contract-attorney-site.github.io/contract-templates-ar/) | [المكتبة القانونية](https://contract-attorney-site.github.io/legal-library/) | [أسئلة وأجوبة](https://contract-attorney-site.github.io/legal-qa/)
