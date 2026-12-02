@@ -9,4 +9,4 @@
 
 ## مواقع الكاتب
 
-- [الموقع الرئيسي](https://www.contract-attorney.net/) | [متجر النماذج الجاهزة](https://contract-attorney-site.github.io/contract-templates-ar/) | [المكتبة القانونية](https://contract-attorney-site.github.io/legal-library/) | [أسئلة وأجوبة](https://contract-attorney-site.github.io/legal-qa/)
+- [الموقع الرئيسي](https://www.contract-attorney.net/) | [متجر النماذج الجاهزة](https://arabiccontracts.com/) | [المكتبة القانونية](https://contract-attorney-site.github.io/legal-library/) | [أسئلة وأجوبة](https://contract-attorney-site.github.io/legal-qa/)
